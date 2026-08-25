@@ -1,0 +1,6 @@
+@menssageria_HostAddress = http://localhost:5027
+
+GET {{menssageria_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
